@@ -5,9 +5,11 @@ import { join } from "node:path";
 
 const LIMIT = 280;
 
-// Pass 1 shortlist (warmth first, then wit, then originality).
+// Shortlist, ranked by the judge's order: smile for any stranger, warmth, wit, originality.
+// Pass 2: the pick credits the reader with a real kindness (warmth) and lands a twist on the
+// legend growing in the retelling (wit), with one concrete number; every reader has held a door.
 const CANDIDATES: string[] = [
-  "Somewhere, a stranger still tells the story of the day you held the door for them, and that door gets ten pounds heavier every time.",
+  "Somewhere, a stranger still tells the story of the time you held the door, and the door gets ten pounds heavier with every telling.",
   "You have exactly the face lost tourists choose to ask for directions, which means strangers have been quietly voting you kind for years.",
   "You've almost certainly been someone's favorite stranger at least once, and you'll never know which Tuesday it was.",
   "Somewhere a dog just heard a car door and lost its whole mind with joy, and it might be about you.",
